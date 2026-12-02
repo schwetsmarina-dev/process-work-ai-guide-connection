@@ -70,13 +70,13 @@
     "react-leaflet": "^4.2.1",
     "react-markdown": "^9.0.1",
     "react-resizable-panels": "^2.1.7",
-    "react-router-dom": "~7.18.4",
+    "react-router-dom": "~7.18.5",
     "recharts": "^2.15.4",
     "sonner": "^2.0.8",
     "tailwind-merge": "^3.7.0",
     "three": "^0.186.1",
     "vaul": "^1.1.2",
-    "zod": "^3.24.2"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@eslint/js": "^9.19.0",
@@ -95,7 +95,15 @@
     "tailwindcss": "^4.3.3",
     "tailwindcss-animate": "^1.0.7",
     "typescript": "^5.8.2",
-    "vite": "~6.4.2",
+    "vite": "~6.4.4",
     "vitest": "~5.0.3"
+  },
+  "overrides": {
+    "dompurify": "3.4.17",
+    "follow-redirects": "1.16.2",
+    "source-map-js": "1.2.2",
+    "engine.io-client": {
+      "ws": "8.23.0"
+    }
   }
 }
